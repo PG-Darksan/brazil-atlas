@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ブラジル語アトラス — 日本人のためのブラジルポルトガル語学習＆ブラジル文化・主要都市ガイド</title>
+  <meta
+    name="description"
+    content="日本人がブラジル語（ブラジルポルトガル語 / Português do Brasil）を音声付きで楽しく学べるオープン学習サイト。日本人特有のつまずきを解消する発音ラボ、48の実践フレーズ、動詞活用ビルダー、フラッシュカード＆クイズ、インタラクティブSVG地図による9大主要都市ガイドとブラジル文化百科を収録。"
+  />
+  <meta name="keywords" content="ブラジル語,ブラジルポルトガル語,ポルトガル語 学習,ブラジル 文化,ブラジル 主要都市,サンパウロ,リオデジャネイロ,発音,フレーズ" />
+  <meta property="og:title" content="ブラジル語アトラス — 日本人のためのブラジルポルトガル語＆文化・主要都市ガイド" />
+  <meta
+    property="og:description"
+    content="音声付き発音ラボ・48フレーズ・動詞活用ビルダー・クイズに加え、SVG地図で巡るブラジル9大都市と食・音楽・サッカー・日系文化を完全解説。"
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://pg-darksan.github.io/brazil-atlas/" />
+  <meta property="og:image" content="https://pg-darksan.github.io/brazil-atlas/assets/hero-rio.jpg" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+
+  <!-- Google Fonts: Editorial Serif + Crisp Japanese & Portuguese Sans + Tabular Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@500;600;700&family=Shippori+Mincho:wght@600;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "ブラジル語アトラス（Brazil Atlas）",
+      "url": "https://pg-darksan.github.io/brazil-atlas/",
+      "inLanguage": "ja",
+      "description": "日本人がブラジルポルトガル語（ブラジル語）とブラジルの文化・主要都市を音声付きで学べるインタラクティブ学習サイト"
+    }
+  </script>
+</head>
+<body>
+  <!-- ======================================================================
+       STICKY SITE HEADER
+       ====================================================================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="#top" aria-label="ブラジル語アトラス トップへ">
+        <img class="brand-mark" src="./favicon.svg" width="34" height="34" alt="" aria-hidden="true" />
+        <span class="brand-text">
+          <span class="brand-title">ブラジル語アトラス</span>
+          <span class="brand-sub">Português do Brasil &amp; Cultura</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="メインナビゲーション">
+        <a class="nav-link" href="#overview">基礎知識</a>
+        <a class="nav-link" href="#pronunciation">発音ラボ</a>
+        <a class="nav-link" href="#phrases">実践フレーズ</a>
+        <a class="nav-link" href="#grammar">文法・活用</a>
+        <a class="nav-link" href="#dojo">単語・クイズ</a>
+        <a class="nav-link" href="#cities">主要都市</a>
+        <a class="nav-link" href="#culture">文化百科</a>
+      </nav>
+
+      <div class="header-utilities">
+        <a class="header-vc-badge" href="#visitor-counter" title="来客数カウンターへ移動">
+          <span class="vc-dot" id="header-vc-dot" aria-hidden="true"></span>
+          <span class="header-vc-label">来客数</span>
+          <span class="header-vc-num" id="header-visitor-count">---</span>
+        </a>
+        <button
+          type="button"
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-controls="site-nav"
+          aria-expanded="false"
+          aria-label="メニューを開く"
+        >
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ====================================================================
+         HERO SECTION
+         ==================================================================== -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="hero-kicker">Bem-vindo ao Brasil · 日本人のためのブラジル語入門</p>
+          <h1 class="hero-title">音とリズムで身につく、<br />ブラジル語とブラジル文化の地図。</h1>
+          <p class="hero-lead">
+            ブラジルで話される<strong>ブラジルポルトガル語（Português do Brasil）</strong>は、太陽のように明るく、音楽的な響きを持つ世界2億人超の言語です。パン・ボタン・コップなど実は日本語と深い縁があるこの言葉を、<strong>ネイティブ音声・発音ラボ・実践フレーズ・動詞活用・9大都市アトラス・文化百科</strong>で楽しく体系的に学びましょう。
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" id="hero-cta-pron" href="#pronunciation">発音ラボから始める →</a>
+            <a class="btn btn-secondary" id="hero-cta-cities" href="#cities">主要都市マップを見る</a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <div class="hero-stat-num">48＋2会話</div>
+              <div class="hero-stat-label">音声＆カタカナ付き実践フレーズ</div>
+            </div>
+            <div>
+              <div class="hero-stat-num">9大都市</div>
+              <div class="hero-stat-label">ご当地訛り付きSVG地図ガイド</div>
+            </div>
+            <div>
+              <div class="hero-stat-num">6大テーマ</div>
+              <div class="hero-stat-label">食・音楽・サッカー・日伯史・マナー</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <figure class="hero-photo-frame" style="margin:0;">
+            <img
+              src="./assets/hero-rio.jpg"
+              width="1376"
+              height="768"
+              alt="黄金色の夕陽に輝くリオデジャネイロのポン・ジ・アスーカルとグアナバラ湾の絶景"
+              fetchpriority="high"
+            />
+            <figcaption class="hero-photo-caption">Rio de Janeiro — ポン・ジ・アスーカルとグアナバラ湾</figcaption>
+          </figure>
+
+          <div class="today-phrase-card" aria-label="今日のブラジル語フレーズ">
+            <div class="today-phrase-top">
+              <span class="today-phrase-label">今日のひとこと · Frase do Dia</span>
+              <div style="display:flex; gap:6px; align-items:center;">
+                <button type="button" class="speak-btn" id="today-speak-btn" data-speak="Tudo bem?">
+                  <span class="speak-btn-icon" aria-hidden="true">▶</span>
+                  <span>聴く</span>
+                </button>
+                <button type="button" class="btn btn-secondary btn-sm" id="today-next-btn" style="padding:4px 10px; font-size:0.75rem;">
+                  別の一言 ↻
+                </button>
+              </div>
+            </div>
+            <p class="today-phrase-pt" id="today-pt">Tudo bem? — Tudo ótimo!</p>
+            <p class="today-phrase-kana" id="today-kana">トゥードゥ・ベイン？ — トゥードゥ・オーチモゥ！</p>
+            <p class="today-phrase-ja" id="today-ja">元気？／大丈夫？ — 絶好調だよ！</p>
+            <p style="font-size:0.8rem; color:var(--ink-muted); margin:6px 0 0;" id="today-note"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="wave-divider" aria-hidden="true"></div>
+
+    <!-- ====================================================================
+         SECTION 1: OVERVIEW & LOANWORDS
+         ==================================================================== -->
+    <section class="section" id="overview">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">01 · ABOUT BRAZILIAN PORTUGUESE</p>
+            <h2 class="section-title">「ブラジル語」とは？ 基礎知識と日本語との意外な絆</h2>
+            <p class="section-desc">
+              南米の多くの国がスペイン語を話すなか、ブラジルだけが公用語として<strong>ポルトガル語</strong>を話します。日本人が親しみを込めて「ブラジル語」と呼ぶこの言語の特徴をまず押さえましょう。
+            </p>
+          </div>
+          <div class="speech-bar" aria-label="音声読み上げ速度設定">
+            <span id="voice-status-text">音声設定を読み込み中...</span>
+            <div class="speed-toggle" role="group" aria-label="読み上げ速度">
+              <button type="button" class="speed-btn is-active" data-speech-rate="0.96">通常 1.0x</button>
+              <button type="button" class="speed-btn" data-speech-rate="0.72">ゆっくり 0.7x</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="overview-grid">
+          <article class="editorial-card">
+            <h3>なぜブラジルだけポルトガル語なの？</h3>
+            <p>
+              きっかけは大航海時代の<strong>1494年「トルデシリャス条約」</strong>です。スペインとポルトガルが新世界の勢力圏を東西に分けた結果、1500年にペドロ・アルヴァレス・カブラルが到達したブラジルはポルトガル領となりました。
+            </p>
+            <p>
+              その後500年以上の間に、先住民トゥピ語の自然・地名（<em>açaí</em>, <em>Iguaçu</em>, <em>tucano</em>）、アフリカ諸語のリズムと食文化（<em>samba</em>, <em>dendê</em>, <em>moleque</em>）、そしてイタリアや日本をはじめとする世界中の移民文化が溶け合い、本国ポルトガルとは異なる独自の豊かな<strong>「ブラジルポルトガル語（PT-BR）」</strong>へと進化しました。現在、世界のポルトガル語話者の約8割をブラジル人が占めています。
+            </p>
+          </article>
+
+          <article class="editorial-card">
+            <h3>ブラジル（PT-BR）とポルトガル本国（PT-PT）の違い</h3>
+            <p>ちょうどアメリカ英語とイギリス英語のように、お互い通じますが発音・語彙・日常文法に大きな個性があります。</p>
+            <table class="comparison-table">
+              <thead>
+                <tr>
+                  <th>ポイント</th>
+                  <th>ブラジル（PT-BR）</th>
+                  <th>ポルトガル本国（PT-PT）</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>音の印象</td>
+                  <td><strong>母音が明るく開く</strong>、di/ti＝ジ/チ</td>
+                  <td>母音が弱く早口、子音が重なる印象</td>
+                </tr>
+                <tr>
+                  <td>「あなた」</td>
+                  <td><strong>você</strong> を幅広く使用</td>
+                  <td>親しい相手は <em>tu</em> を多用</td>
+                </tr>
+                <tr>
+                  <td>進行形</td>
+                  <td><strong>estou falando</strong>（-ndo形）</td>
+                  <td><em>estou a falar</em>（a + 不定詞）</td>
+                </tr>
+                <tr>
+                  <td>日常語彙</td>
+                  <td><strong>ônibus</strong>（バス）/ <strong>celular</strong>（スマホ）/ <strong>suco</strong>（ジュース）</td>
+                  <td><em>autocarro</em> / <em>telemóvel</em> / <em>sumo</em></td>
+                </tr>
+              </tbody>
+            </table>
+          </article>
+        </div>
+
+        <div class="loanwords-box">
+          <div class="loanwords-head">
+            <h3>実はもう知っている！日本語になったポルトガル語（クリックで発音再生）</h3>
+            <span style="font-size:0.82rem; color:var(--ink-muted);">16世紀の南蛮貿易で伝わり、今も私たちが毎日使っている言葉たち</span>
+          </div>
+          <div class="loanwords-grid" id="loanwords-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 2: PRONUNCIATION LAB
+         ==================================================================== -->
+    <section class="section section-sand" id="pronunciation">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">02 · PRONUNCIATION LAB</p>
+            <h2 class="section-title">発音ラボ — 日本人が最初につまずく6大発音ルール</h2>
+            <p class="section-desc">
+              ポルトガル語はローマ字読みに近い部分が多い一方、<strong>「R＝ハ行」「D/T＝ジ・チ」「語末L＝ウ」「鼻母音」</strong>の4つを押さえるだけで、リスニングもスピーキングも一気に劇的に通じるようになります！
+            </p>
+          </div>
+        </div>
+
+        <div class="tabs-row" id="pron-tabs" role="tablist" aria-label="発音ルール選択"></div>
+        <div class="pron-panel" id="pron-panel" role="tabpanel"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 3: PRACTICAL PHRASEBOOK & DIALOGUES
+         ==================================================================== -->
+    <section class="section" id="phrases">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">03 · PRACTICAL PHRASEBOOK</p>
+            <h2 class="section-title">シーン別 実践フレーズ帳（48表現＋2実践会話）</h2>
+            <p class="section-desc">
+              旅行・カフェ・シュハスコ・サッカー観戦・現地の人との交流でそのまま使える自然なブラジル語表現を厳選。覚えたフレーズにチェックを入れて進捗を記録できます（ブラウザに自動保存）。
+            </p>
+          </div>
+          <div class="progress-strip" aria-label="フレーズ習得進捗">
+            <span id="mastery-count-text">0 / 48 習得 (0%)</span>
+            <div class="progress-bar-track" aria-hidden="true">
+              <div class="progress-bar-fill" id="mastery-bar-fill"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="phrase-toolbar">
+          <div class="search-box">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <input
+              type="search"
+              class="search-input"
+              id="phrase-search-input"
+              placeholder="キーワード検索（例：コーヒー、ありがとう、pão、トイレ...）"
+              aria-label="フレーズを検索"
+            />
+          </div>
+          <label class="check-filter-label">
+            <input type="checkbox" id="only-unmastered-checkbox" />
+            <span>未習得のフレーズだけ表示</span>
+          </label>
+        </div>
+
+        <div class="tabs-row" id="phrase-cat-tabs" role="tablist" aria-label="フレーズカテゴリ"></div>
+        <div class="phrases-grid" id="phrases-grid"></div>
+
+        <h3 style="font-family:var(--font-serif); font-size:1.35rem; margin: 12px 0 16px;">そのまま真似できるミニ実践会話</h3>
+        <div class="dialogues-grid" id="dialogues-grid"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 4: GRAMMAR & VERB CONJUGATOR
+         ==================================================================== -->
+    <section class="section section-sand" id="grammar">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">04 · GRAMMAR &amp; VERB BUILDER</p>
+            <h2 class="section-title">日本人のための基礎文法 ＆ 動詞活用ビルダー</h2>
+            <p class="section-desc">
+              分厚い文法書を読む前に、まずは会話の8割をカバーする<strong>4つの基本ルール</strong>と、ブラジル日常会話で本当に使われる<strong>動詞活用パターン</strong>を体感しましょう。
+            </p>
+          </div>
+        </div>
+
+        <div class="grammar-cards-grid">
+          <article class="grammar-card">
+            <span class="grammar-badge">RULE 1 · 名詞の性と冠詞</span>
+            <h3>すべての名詞は「男性」か「女性」に分かれる</h3>
+            <p>
+              基本的に<strong>「-o」で終わる語は男性名詞</strong>（定冠詞 <code>o</code> / 不定冠詞 <code>um</code>）、<strong>「-a」で終わる語は女性名詞</strong>（定冠詞 <code>a</code> / 不定冠詞 <code>uma</code>）です。形容詞も名詞の性に合わせます。
+            </p>
+            <ul class="grammar-examples">
+              <li><span><strong>o</strong> carro <strong>branco</strong>（白い車・男性）</span><button type="button" class="speak-btn" data-speak="o carro branco">▶ 聴く</button></li>
+              <li><span><strong>a</strong> casa <strong>branca</strong>（白い家・女性）</span><button type="button" class="speak-btn" data-speak="a casa branca">▶ 聴く</button></li>
+            </ul>
+          </article>
+
+          <article class="grammar-card">
+            <span class="grammar-badge">RULE 2 · SER と ESTAR の違い</span>
+            <h3>「本来の性質（ser）」と「今の状態（estar）」を使い分ける</h3>
+            <p>
+              英語の be 動詞にあたる語が2つあります。<strong>ser</strong> は国籍・職業・本質など変わりにくいこと、<strong>estar</strong> は気分・温度・今の居場所など一時的な状態に使います。
+            </p>
+            <ul class="grammar-examples">
+              <li><span>O café <strong>é</strong> brasileiro.（コーヒーはブラジル産だ＝本質）</span><button type="button" class="speak-btn" data-speak="O café é brasileiro.">▶ 聴く</button></li>
+              <li><span>O café <strong>está</strong> quente.（コーヒーが今熱い＝一時状態）</span><button type="button" class="speak-btn" data-speak="O café está quente.">▶ 聴く</button></li>
+            </ul>
+          </article>
+
+          <article class="grammar-card">
+            <span class="grammar-badge">RULE 3 · ブラジル流の「あなた」と「私たち」</span>
+            <h3>Você と A gente を覚えると活用が半分で済む！</h3>
+            <p>
+              ブラジルの日常会話では「あなた」に <strong>você</strong>、「私たち」に <strong>a gente（ア・ジェンチ）</strong> を多用します。どちらも動詞は<strong>3人称単数形</strong>を使うため、実際の会話で覚える活用形がとてもシンプルになります！
+            </p>
+            <ul class="grammar-examples">
+              <li><span><strong>Você fala</strong> português.（あなたはポルトガル語を話す）</span><button type="button" class="speak-btn" data-speak="Você fala português.">▶ 聴く</button></li>
+              <li><span><strong>A gente fala</strong> português.（私たちはポルトガル語を話す）</span><button type="button" class="speak-btn" data-speak="A gente fala português.">▶ 聴く</button></li>
+            </ul>
+          </article>
+
+          <article class="grammar-card">
+            <span class="grammar-badge">RULE 4 · 疑問文と否定文は超シンプル</span>
+            <h3>疑問文は語尾を上げるだけ！否定は動詞の前に não</h3>
+            <p>
+              英語の do/does のような助動詞は不要！平叙文のまま語尾を上げれば疑問文になります。否定文も動詞の直前に <strong>não（ナォン）</strong> を置くだけで完成です。
+            </p>
+            <ul class="grammar-examples">
+              <li><span>Você gosta de samba<strong>?</strong>（サンバは好きですか？）</span><button type="button" class="speak-btn" data-speak="Você gosta de samba?">▶ 聴く</button></li>
+              <li><span>Eu <strong>não</strong> falo muito rápido.（私は速く話しません）</span><button type="button" class="speak-btn" data-speak="Eu não falo muito rápido.">▶ 聴く</button></li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- Interactive Verb Conjugation Builder -->
+        <div class="conjugator-box" id="verb-conjugator">
+          <div class="conjugator-head">
+            <div>
+              <h3>インタラクティブ動詞活用ビルダー</h3>
+              <p style="margin:0; font-size:0.88rem; color:var(--ink-secondary);">重要動詞と時制を選ぶと、ブラジル日常会話の主語（<code>A gente</code> 含む）ごとの活用・発音・例文を一目で確認＆試聴できます。</p>
+            </div>
+          </div>
+
+          <div class="conjugator-controls">
+            <div class="control-group">
+              <label class="control-label" for="verb-select">動詞を選ぶ</label>
+              <select class="select-input" id="verb-select"></select>
+            </div>
+            <div class="control-group" style="flex: 2 1 320px;">
+              <span class="control-label">時制を選ぶ</span>
+              <div class="tense-pills" role="group" aria-label="時制選択">
+                <button type="button" class="tense-btn is-active" data-tense="present">現在形（〜する）</button>
+                <button type="button" class="tense-btn" data-tense="past">完全過去（〜した）</button>
+                <button type="button" class="tense-btn" data-tense="future">近接未来（ir＋原形）</button>
+                <button type="button" class="tense-btn" data-tense="progressive">現在進行形（〜している）</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="conj-meta" id="conj-meta"></div>
+
+          <div class="conj-table-wrap">
+            <table class="conj-table">
+              <thead>
+                <tr>
+                  <th>主語</th>
+                  <th>活用形・読み方</th>
+                  <th>実践例文</th>
+                  <th>音声</th>
+                </tr>
+              </thead>
+              <tbody id="conj-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SPONSOR BANNER 1: HisatorNotebook (PR · 広告)
+         ==================================================================== -->
+    <aside class="sponsor-section" aria-label="スポンサー広告：HisatorNotebook">
+      <div class="container">
+        <div class="sponsor-banner">
+          <div class="sponsor-logo-wrap">
+            <img
+              class="sponsor-logo"
+              src="./assets/hisator-logo.png"
+              width="68"
+              height="68"
+              alt="HisatorNotebook 公式アイコン"
+              decoding="async"
+            />
+            <span class="sponsor-pr-badge">PR · 広告</span>
+          </div>
+
+          <div>
+            <p class="sponsor-eyebrow">ALL-IN-ONE AI WORKSPACE · Windows / Android</p>
+            <h2 class="sponsor-title">ブラジル語の動詞活用マップ・語学PDF・現地動画リスニングを、1つのワークスペースに。</h2>
+            <p class="sponsor-desc">
+              <strong>HisatorNotebook</strong> は、階層マインドマップ・自由ノート・PDF直接ペン書き込み・Office / Markdown 編集・広告なしの集中動画プレイヤー・3大AI（ChatGPT / Gemini / Claude）＆ 3大 AI CLI 連携・317資格試験対策パネルを1つに統合したオールインワン学習＆仕事アプリ。ポルトガル語の単語ツリー整理や、ボサノバ／現地YouTubeの集中リスニング、ブラジル旅行ガイドPDFへの書き込みにも最適です。
+            </p>
+            <ul class="sponsor-features">
+              <li>階層マインドマップ ＆ 全体図ミニマップ</li>
+              <li>PDF ペン書込 / Office / Markdown</li>
+              <li>広告なし集中動画プレイヤー</li>
+              <li>3大AI ＆ 317資格試験対策パネル</li>
+              <li>2分割・4画面分割ワークスペース</li>
+            </ul>
+          </div>
+
+          <div class="sponsor-cta">
+            <a
+              class="btn btn-primary"
+              id="ad-mid-cta"
+              href="https://hisator-notebook.com/"
+              target="_blank"
+              rel="sponsored noopener noreferrer"
+            >
+              HisatorNotebook 公式サイトを見る ↗
+            </a>
+            <span class="sponsor-platform-note">Windows 10/11 · Android 8.0+ · 30言語対応</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- ====================================================================
+         SECTION 5: PRACTICE DOJO (FLASHCARDS & QUIZ)
+         ==================================================================== -->
+    <section class="section" id="dojo">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">05 · PRACTICE DOJO</p>
+            <h2 class="section-title">単語フラッシュカード ＆ 3モード実力クイズ</h2>
+            <p class="section-desc">
+              聴いて・めくって・答えて記憶に定着！カードをクリックすると日本語訳と例文が表示されます。クイズは語学4択・リスニング・文化＆地理トリビアの3モードを搭載。
+            </p>
+          </div>
+        </div>
+
+        <div class="dojo-shell">
+          <div class="dojo-mode-switch" role="tablist" aria-label="練習モード切替">
+            <button type="button" class="dojo-mode-btn is-active" data-dojo-mode="flashcards">単語フラッシュカード</button>
+            <button type="button" class="dojo-mode-btn" data-dojo-mode="quiz">3モード実力クイズ</button>
+          </div>
+
+          <!-- Flashcards Panel -->
+          <div id="dojo-flashcards-panel">
+            <div class="tabs-row" style="margin-bottom:14px;">
+              <button type="button" class="tab-btn is-active" data-fc-deck="all">すべて (32)</button>
+              <button type="button" class="tab-btn" data-fc-deck="basic">基本・あいさつ</button>
+              <button type="button" class="tab-btn" data-fc-deck="food">食・カフェ</button>
+              <button type="button" class="tab-btn" data-fc-deck="travel">旅・街歩き</button>
+              <button type="button" class="tab-btn" data-fc-deck="culture">文化・感情</button>
+            </div>
+
+            <div class="flashcard-stage">
+              <div class="flashcard-meta">
+                <span>カードをクリックしてめくる</span>
+                <strong id="fc-counter">1 / 32</strong>
+              </div>
+
+              <div class="flashcard" id="flashcard-card" tabindex="0" role="button" aria-label="フラッシュカードをめくる">
+                <div class="flashcard-face flashcard-front">
+                  <span class="fc-tag" id="fc-tag">基本</span>
+                  <p class="fc-word" id="fc-word">Obrigado / Obrigada</p>
+                  <p class="fc-kana" id="fc-kana">オブリガードゥ / オブリガーダ</p>
+                  <button type="button" class="speak-btn" id="fc-speak-btn" data-speak="Obrigado">
+                    <span class="speak-btn-icon" aria-hidden="true">▶</span>
+                    <span>発音を聴く</span>
+                  </button>
+                  <span class="fc-hint">タップ／クリックで日本語訳を見る</span>
+                </div>
+                <div class="flashcard-face flashcard-back">
+                  <span class="fc-tag" style="background:var(--bg-emerald-soft); color:var(--emerald-deep);">日本語訳 ＆ 例文</span>
+                  <p class="fc-meaning" id="fc-meaning">ありがとう（男性 / 女性）</p>
+                  <p class="fc-example" id="fc-example"></p>
+                  <span class="fc-hint">もう一度クリックで表面に戻る</span>
+                </div>
+              </div>
+
+              <div class="flashcard-controls">
+                <button type="button" class="btn btn-secondary btn-sm" id="fc-prev-btn">← 前のカード</button>
+                <button type="button" class="btn btn-cobalt btn-sm" id="fc-flip-btn">裏返す ↻</button>
+                <button type="button" class="btn btn-secondary btn-sm" id="fc-shuffle-btn">ランダム</button>
+                <button type="button" class="btn btn-primary btn-sm" id="fc-next-btn">次のカード →</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quiz Panel -->
+          <div id="dojo-quiz-panel" hidden>
+            <div class="tabs-row" style="margin-bottom:18px;">
+              <button type="button" class="tab-btn is-active" data-quiz-mode="language">語学・発音クイズ (7問)</button>
+              <button type="button" class="tab-btn" data-quiz-mode="listening">リスニングクイズ (7問)</button>
+              <button type="button" class="tab-btn" data-quiz-mode="culture">ブラジル文化・都市クイズ (7問)</button>
+            </div>
+            <div class="quiz-box" id="quiz-stage"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 6: BRAZIL MAJOR CITIES INTERACTIVE ATLAS
+         ==================================================================== -->
+    <section class="section section-sand" id="cities">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">06 · INTERACTIVE CITIES ATLAS</p>
+            <h2 class="section-title">ブラジル5大地域 ＆ 主要9都市ガイド</h2>
+            <p class="section-desc">
+              日本の約<strong>22.5倍</strong>もの国土を持つブラジルは、地域ごとに気候・食・音楽・ポルトガル語の訛りまでまったく異なります。地図上のピンや地域をクリックして各都市の個性を旅しましょう。
+            </p>
+          </div>
+        </div>
+
+        <div class="tabs-row" id="region-tabs" role="tablist" aria-label="ブラジル5大地域フィルタ"></div>
+
+        <div class="atlas-grid">
+          <!-- Interactive Handcrafted Brazil 5-Region SVG Map -->
+          <div class="map-card">
+            <div class="map-legend" aria-label="地域凡例">
+              <span class="legend-item"><span class="legend-swatch" style="background:#6fa981;"></span>北部</span>
+              <span class="legend-item"><span class="legend-swatch" style="background:#e6b763;"></span>北東部</span>
+              <span class="legend-item"><span class="legend-swatch" style="background:#d99b6e;"></span>中西部</span>
+              <span class="legend-item"><span class="legend-swatch" style="background:#6498b8;"></span>南東部</span>
+              <span class="legend-item"><span class="legend-swatch" style="background:#8ea870;"></span>南部</span>
+            </div>
+
+            <svg
+              class="brazil-map-svg"
+              viewBox="0 0 520 500"
+              role="img"
+              aria-label="ブラジル5大地域と主要9都市のインタラクティブ地図"
+            >
+              <!-- Subtle Equator & Tropic of Capricorn lines -->
+              <line x1="16" y1="86" x2="504" y2="86" stroke="#b6d0df" stroke-width="1" stroke-dasharray="5 5" />
+              <text x="24" y="80" fill="#5e8299" font-size="10" font-weight="600">赤道 (0°)</text>
+              <line x1="16" y1="354" x2="504" y2="354" stroke="#b6d0df" stroke-width="1" stroke-dasharray="5 5" />
+              <text x="24" y="348" fill="#5e8299" font-size="10" font-weight="600">南回帰線 (23.5°S)</text>
+
+              <!-- Atlantic Ocean Label -->
+              <text x="455" y="390" fill="#6d93aa" font-size="11" font-weight="700" text-anchor="middle" letter-spacing="1">大西洋</text>
+              <text x="455" y="405" fill="#7da2b8" font-size="9" text-anchor="middle">Oceano Atlântico</text>
+
+              <!-- 5 Macro-Regions of Brazil -->
+              <polygon
+                class="map-region"
+                data-map-region="norte"
+                fill="#6fa981"
+                points="175,30 226,46 288,36 306,66 340,94 332,126 314,194 298,200 222,198 152,216 92,198 56,184 44,126 96,74 150,58"
+              />
+              <polygon
+                class="map-region"
+                data-map-region="nordeste"
+                fill="#e6b763"
+                points="340,94 382,108 438,124 476,144 482,174 446,226 436,248 428,274 404,264 360,256 338,214 314,194 332,126"
+              />
+              <polygon
+                class="map-region"
+                data-map-region="centro-oeste"
+                fill="#d99b6e"
+                points="152,216 222,198 298,200 314,194 338,214 360,256 346,294 312,318 288,342 268,354 232,340 220,280 176,248"
+              />
+              <polygon
+                class="map-region"
+                data-map-region="sudeste"
+                fill="#6498b8"
+                points="360,256 404,264 428,274 428,312 408,348 386,352 348,366 324,376 288,342 312,318 346,294"
+              />
+              <polygon
+                class="map-region"
+                data-map-region="sul"
+                fill="#8ea870"
+                points="268,354 288,342 324,376 334,404 314,448 278,476 236,442 246,404 264,380"
+              />
+
+              <!-- Stylized Amazon River path -->
+              <path
+                d="M 64,132 Q 130,126 205,122 T 326,90"
+                fill="none"
+                stroke="#cbe5f2"
+                stroke-width="3"
+                stroke-linecap="round"
+                opacity="0.78"
+                pointer-events="none"
+              />
+
+              <!-- Region Labels -->
+              <text x="155" y="156" fill="#173824" font-size="11" font-weight="700" opacity="0.72" pointer-events="none">NORTE</text>
+              <text x="394" y="182" fill="#5b3d06" font-size="10.5" font-weight="700" opacity="0.72" pointer-events="none">NORDESTE</text>
+              <text x="234" y="274" fill="#572c10" font-size="10" font-weight="700" opacity="0.72" pointer-events="none">CENTRO-OESTE</text>
+              <text x="358" y="330" fill="#11334a" font-size="9.5" font-weight="700" opacity="0.65" pointer-events="none">SUDESTE</text>
+              <text x="282" y="432" fill="#233814" font-size="10.5" font-weight="700" opacity="0.72" pointer-events="none">SUL</text>
+
+              <!-- Dynamic City Pins injected by app.js -->
+              <g id="map-pins-layer"></g>
+            </svg>
+
+            <div class="city-selector-list" id="city-selector-list" aria-label="都市選択リスト"></div>
+          </div>
+
+          <!-- Active City Detail Panel -->
+          <article class="city-detail-card" id="city-detail-card" aria-live="polite"></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 7: BRAZIL CULTURE ENCYCLOPEDIA
+         ==================================================================== -->
+    <section class="section" id="culture">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">07 · BRAZIL CULTURE ENCYCLOPEDIA</p>
+            <h2 class="section-title">ブラジル文化百科 — 食・音楽・サッカー・祝祭・日伯の絆・マナー</h2>
+            <p class="section-desc">
+              言語の奥には、その土地の暮らしと価値観が息づいています。現地を10倍深く味わうための6つの文化ガイドを、ポルトガル語用語の発音付きで解説します。
+            </p>
+          </div>
+        </div>
+
+        <div class="culture-visual-strip">
+          <figure class="culture-photo-card" style="margin:0;">
+            <img
+              src="./assets/culture-food.jpg"
+              width="1376"
+              height="768"
+              alt="フェイジョアーダ、ポン・ジ・ケイジョ、アサイーボウル、カイピリーニャ、カフェジーニョが並ぶブラジルの食卓"
+              decoding="async"
+            />
+            <figcaption class="culture-photo-overlay">
+              <strong>ブラジルの食卓（Gastronomia Brasileira）</strong>
+              <span>フェイジョアーダ・ポン・ジ・ケイジョ・アサイー・カイピリーニャ・カフェジーニョ</span>
+            </figcaption>
+          </figure>
+          <figure class="culture-photo-card" style="margin:0;">
+            <img
+              src="./assets/culture-salvador.jpg"
+              width="1376"
+              height="768"
+              alt="サルヴァドール・ペロウリーニョのカラフルな石畳の街並みとバルコニーのアコースティックギター"
+              decoding="async"
+            />
+            <figcaption class="culture-photo-overlay">
+              <strong>色彩と音楽の街（Salvador &amp; Música）</strong>
+              <span>パステル色のコロニアル建築と、暮らしに息づくギター＆パーカッション</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="tabs-row" id="culture-tabs" role="tablist" aria-label="ブラジル文化カテゴリ"></div>
+        <div class="culture-panel" id="culture-panel" role="tabpanel"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SPONSOR BANNER 2: Compact HisatorNotebook PR Banner
+         ==================================================================== -->
+    <aside class="sponsor-section" aria-label="スポンサー広告：HisatorNotebook（コンパクト）">
+      <div class="container">
+        <div class="sponsor-banner is-compact">
+          <div class="sponsor-logo-wrap">
+            <img
+              class="sponsor-logo"
+              src="./assets/hisator-logo.png"
+              width="52"
+              height="52"
+              alt="HisatorNotebook 公式アイコン"
+              decoding="async"
+            />
+            <span class="sponsor-pr-badge">PR · 広告</span>
+          </div>
+
+          <div>
+            <p class="sponsor-eyebrow">LEARNING WORKSPACE FOR LANGUAGES &amp; TRAVEL</p>
+            <h2 class="sponsor-title" style="font-size:1.06rem;">覚えたブラジル語フレーズや旅のプランを、自分だけのマインドマップ辞典に育てよう。</h2>
+            <p class="sponsor-desc" style="margin-bottom:0;">
+              <strong>HisatorNotebook</strong>（Windows / Android）なら、階層マインドマップ・PDF書き込み・広告なし動画学習・3大AI連携＆317資格試験対策が1つのアプリで完結。
+            </p>
+          </div>
+
+          <div class="sponsor-cta">
+            <a
+              class="btn btn-primary btn-sm"
+              id="ad-bottom-cta"
+              href="https://hisator-notebook.com/"
+              target="_blank"
+              rel="sponsored noopener noreferrer"
+            >
+              hisator-notebook.com へ ↗
+            </a>
+          </div>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <!-- ======================================================================
+       FOOTER & LIVE VISITOR COUNTER PANEL
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2 class="footer-brand-title">ブラジル語アトラス（Brazil Atlas）</h2>
+          <p class="footer-desc">
+            日本人がブラジルポルトガル語（ブラジル語）の音・文法・日常フレーズと、ブラジルの豊かな文化・主要都市を楽しく体系的に学べるオープン学習サイト。ビルド不要の純粋な HTML / CSS / JavaScript で構成し、GitHub Pages で公開しています。
+          </p>
+          <p class="footer-sources">
+            言語仕様：Português do Brasil（ブラジル標準ポルトガル語・2009年正書法協定準拠） ・ 音声合成：Web Speech API (<code>pt-BR</code>)
+          </p>
+        </div>
+
+        <!-- Live Visitor Counter Panel -->
+        <section class="vc-panel" id="visitor-counter" aria-label="来客数カウンター">
+          <div class="vc-panel-head">
+            <h3 class="vc-panel-title">来客数カウンター</h3>
+            <span class="vc-status">
+              <span class="vc-dot" id="vc-status-dot" aria-hidden="true"></span>
+              <span id="vc-status-note">集計データを読み込み中...</span>
+            </span>
+          </div>
+          <div class="vc-metrics">
+            <div class="vc-metric">
+              <span class="vc-metric-label">累計来客数</span>
+              <span class="vc-metric-val" id="footer-visitor-count">---</span>
+            </div>
+            <div class="vc-metric">
+              <span class="vc-metric-label">本日の来客数 (JST)</span>
+              <span class="vc-metric-val" id="today-visitor-count">---</span>
+            </div>
+            <div class="vc-metric">
+              <span class="vc-metric-label">あなたの訪問回数</span>
+              <span class="vc-metric-val" id="personal-visit-count">1</span>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 ブラジル語アトラス（Brazil Atlas）</span>
+        <span>
+          PR：<a href="https://hisator-notebook.com/" target="_blank" rel="sponsored noopener noreferrer">HisatorNotebook（hisator-notebook.com）</a>
+          ・
+          <a href="https://github.com/PG-Darksan/brazil-atlas" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts (deferred in dependency order) -->
+  <script src="./data-language.js" defer></script>
+  <script src="./data-brazil.js" defer></script>
+  <script src="./counter.js" defer></script>
+  <script src="./app.js" defer></script>
+</body>
+</html>

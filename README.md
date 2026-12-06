@@ -2,7 +2,7 @@
 
 日本人がブラジル語（ブラジルポルトガル語 / Português do Brasil）と、ブラジルの文化・主要都市を楽しく体系的に学べるインタラクティブ Web サイトです。
 
-- **公開サイト（GitHub Pages）**: https://pg-darksan.github.io/brazil-atlas/
+- **公開サイト（GitHub Pages）**: https://brazil-atlas.hisator-notebook.com/
 - **PR / スポンサー**: [HisatorNotebook（hisator-notebook.com）](https://hisator-notebook.com/)
 
 ## 主な機能

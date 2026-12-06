@@ -9,31 +9,31 @@ window.BRAZIL_LANG_DATA = {
       pt: "Tudo bem? — Tudo ótimo!",
       kana: "トゥードゥ・ベイン？ — トゥードゥ・オーチモゥ！",
       ja: "元気？／大丈夫？ — 絶好調だよ！",
-      note: "ブラジルで最もよく聞く万能あいさつ。カフェでも道端でも、笑顔で親指を立てて「Tudo bem?」と言えば会話が始まります。"
+      note: "ブラジルで最もよく聞く万能あいさつ。カフェでも道端でも、笑顔で親指を立てて「Tudo bem?」と言えば会話が始まる"
     },
     {
       pt: "Muito obrigado! / Muito obrigada!",
       kana: "ムイントゥ・オブリガードゥ！ / オブリガーダ！",
       ja: "本当にありがとう！",
-      note: "話し手が男性なら「obrigado」、女性なら「obrigada」を使います。相手の性別ではなく自分の性別で決まるのがポイント。"
+      note: "話し手が男性なら「obrigado」、女性なら「obrigada」。相手の性別ではなく自分の性別で決まる"
     },
     {
       pt: "Que saudade de você!",
       kana: "キ・サウダージ・ジ・ヴォセ！",
       ja: "あなたに会いたくてたまらないよ！",
-      note: "「saudade（サウダージ）」はポルトガル語特有の美しい言葉。懐かしい人や場所・時間への切なく温かい恋しさを表します。"
+      note: "「saudade（サウダージ）」はポルトガル語特有の言葉。懐かしい人や場所・時間への切なく温かい恋しさを表す"
     },
     {
       pt: "Um pão de queijo e um cafezinho, por favor.",
       kana: "ウン・パォン・ジ・ケイジュ・イ・ウン・カフェジーニョ、ポゥ・ファヴォー",
       ja: "ポン・ジ・ケイジョ1つとコーヒーを1杯お願いします。",
-      note: "語尾に「-zinho」を付けると「ちょっと小さい・親しみのある」ニュアンスに。ブラジルの日常は cafezinho から始まります。"
+      note: "語尾に「-zinho」を付けると「ちょっと小さい・親しみのある」ニュアンスになる。ブラジルの日常は cafezinho から始まる"
     },
     {
       pt: "Beleza! A gente se vê amanhã.",
       kana: "ベレーザ！ ア・ジェンチ・シ・ヴェ・アマニャン",
       ja: "オッケー！また明日ね。",
-      note: "「A gente（ア・ジェンチ）」はブラジルの日常会話で「私たち」を意味する超定番表現。動詞は3人称単数形を使います。"
+      note: "「A gente（ア・ジェンチ）」はブラジルの日常会話で「私たち」を意味する定番表現。動詞は3人称単数形を使う"
     }
   ],
 
@@ -57,9 +57,9 @@ window.BRAZIL_LANG_DATA = {
       symbol: "R- / -RR- → [h]",
       title: "語頭の R と二重の RR は「ハ行」に近い喉の摩擦音",
       summary:
-        "日本人がブラジルポルトガル語を聞いて最初に驚くのが「R」の音です。英語の巻き舌でも、スペイン語の強い巻き舌でもなく、語頭の R や語中の RR は日本語の「ハ・ヒ・フ・ヘ・ホ」に近い息を吐く音（[h]〜[ʁ]）になります。リオデジャネイロは「ヒオ・ジ・ジャネイロ」と発音されます！",
+        "日本人がブラジルポルトガル語で最初に驚くのが「R」の音。英語の巻き舌でもスペイン語の強い巻き舌でもなく、語頭の R や語中の RR は日本語の「ハ・ヒ・フ・ヘ・ホ」に近い息を吐く音（[h]〜[ʁ]）になる。リオデジャネイロは「ヒオ・ジ・ジャネイロ」と発音される",
       tip:
-        "語中の単独の r（例: caro 高い、para 〜へ）だけは日本語の「ラ行」と同じ弾き音 [ɾ] になります。「carro（車＝カッホ）」と「caro（高い＝カーロ）」の聞き分けが超重要！",
+        "語中の単独の r（例: caro 高い、para 〜へ）だけは日本語の「ラ行」と同じ弾き音 [ɾ] になる。「carro（車＝カッホ）」と「caro（高い＝カーロ）」の聞き分けが重要",
       examples: [
         { word: "Rio de Janeiro", hl: "R", ipa: "[ˈhi.u dʒi ʒaˈnej.ɾu]", kana: "ヒオ・ジ・ジャネイロ", meaning: "リオデジャネイロ", detail: "語頭 R は「ヒ」、語中 r は「ロ」" },
         { word: "carro", hl: "rr", ipa: "[ˈka.hu]", kana: "カッホ", meaning: "車", detail: "RR は喉から息を出す「ホ」" },
@@ -73,11 +73,11 @@ window.BRAZIL_LANG_DATA = {
       id: "dt-palatal",
       label: "D / T ＝ ジ・チ",
       symbol: "di / ti / -de / -te → [dʒi] / [tʃi]",
-      title: "ブラジル最大の個性！ di・ti（と語末 -de・-te）が「ジ・チ」になる",
+      title: "di・ti（と語末 -de・-te）が「ジ・チ」になる",
       summary:
-        "ブラジルの大部分の地域（サンパウロ、リオ、ブラジリアなど）では、D や T の後ろに「イ（i）」の音、または語末で「イ」に弱化する「e」が来ると、口蓋化して日本語の「ジ（dʒi）」「チ（tʃi）」になります。これがブラジルポルトガル語独特の柔らかくリズミカルな響きを生みます。",
+        "ブラジルの大部分の地域（サンパウロ、リオ、ブラジリアなど）では、D や T の後ろに「イ（i）」の音、または語末で「イ」に弱化する「e」が来ると、口蓋化して日本語の「ジ（dʒi）」「チ（tʃi）」になる。これがブラジルポルトガル語独特の柔らかい響きを生む",
       tip:
-        "「Bom dia」は「ボン・ディア」ではなく「ボン・ジーア」、「Boa noite」は「ボア・ノイテ」ではなく「ボア・ノイチ」と発音すると一気にネイティブらしくなります！",
+        "「Bom dia」は「ボン・ディア」ではなく「ボン・ジーア」、「Boa noite」は「ボア・ノイテ」ではなく「ボア・ノイチ」と発音すると、ネイティブらしくなる",
       examples: [
         { word: "bom dia", hl: "di", ipa: "[bõ ˈdʒi.ɐ]", kana: "ボン・ジーア", meaning: "おはよう", detail: "di → ジー" },
         { word: "boa noite", hl: "te", ipa: "[ˈbo.ɐ ˈnoj.tʃi]", kana: "ボア・ノイチ", meaning: "こんばんは／おやすみ", detail: "語末 -te → チ" },
@@ -91,11 +91,11 @@ window.BRAZIL_LANG_DATA = {
       id: "nasal",
       label: "鼻母音 ã / ão / -m",
       symbol: "ã / õ / ão / -m → 鼻に抜ける母音",
-      title: "鼻から息を抜く「鼻母音」がポルトガル語の音楽性を作る",
+      title: "鼻母音がポルトガル語の音楽性を作る",
       summary:
-        "波線記号「~（チウ / til）」が付いた ã・õ や、音節末の m・n は、口と鼻の両方から息を抜く鼻母音になります。とくに「-ão（アォン）」は超頻出（パン・いいえ・心・サンパウロなど）。語末の -m は唇を閉じず、鼻に抜ける「ン」になる点が英語と違います。",
+        "波線記号「~（チウ / til）」が付いた ã・õ や、音節末の m・n は、口と鼻の両方から息を抜く鼻母音になる。とくに「-ão（アォン）」は頻出（パン・いいえ・心・サンパウロなど）。語末の -m は唇を閉じず、鼻に抜ける「ン」になる点が英語と違う",
       tip:
-        "日本語の「あん」「おん」を言うとき、舌を上の歯ぐきにつけずに鼻から息を抜く感覚で「アォン」と発音してみましょう。「São Paulo（サン・パウロ）」も語末の ão を鼻母音にします。",
+        "日本語の「あん」「おん」を言うとき、舌を上の歯ぐきにつけず鼻から息を抜く感覚で「アォン」と発音する。「São Paulo（サン・パウロ）」も語末の ão を鼻母音にする",
       examples: [
         { word: "não", hl: "ão", ipa: "[nɐ̃w̃]", kana: "ナォン", meaning: "いいえ／〜ない", detail: "最重要の鼻二重母音 ão" },
         { word: "pão", hl: "ão", ipa: "[pɐ̃w̃]", kana: "パォン", meaning: "パン", detail: "複数形は pães（パインス）" },
@@ -111,9 +111,9 @@ window.BRAZIL_LANG_DATA = {
       symbol: "-l → [w]  |  -o → [u]  |  -e → [i]",
       title: "語末の L は「ウ」、アクセントのない語末 O は「ウ」、E は「イ」",
       summary:
-        "ブラジルポルトガル語の聞き取りを一気に楽にする3つの法則です。①音節末の L は舌先を付けず「ウ（w）」に発音します（Brasil＝ブラジウ）。②アクセントのない語末の o は「ウ」、③アクセントのない語末の e は「イ」に弱化します。",
+        "聞き取りを楽にする3つの法則。①音節末の L は舌先を付けず「ウ（w）」に発音する（Brasil＝ブラジウ）。②アクセントのない語末の o は「ウ」、③アクセントのない語末の e は「イ」に弱化する",
       tip:
-        "サッカーの「futebol」は「フチボウ」、ブラジルは「ブラジウ」、ありがとう「obrigado」の語末は「ドゥ」に近い「ウ」音で軽く抜けると自然です。",
+        "サッカーの「futebol」は「フチボウ」、ブラジルは「ブラジウ」、ありがとう「obrigado」の語末は「ドゥ」に近い「ウ」音で軽く抜けると自然",
       examples: [
         { word: "Brasil", hl: "l", ipa: "[bɾaˈziw]", kana: "ブラジウ", meaning: "ブラジル", detail: "語末の l → ウ" },
         { word: "futebol", hl: "l", ipa: "[fu.tʃiˈbɔw]", kana: "フチボウ", meaning: "サッカー", detail: "te → チ、語末 l → ウ" },
@@ -129,9 +129,9 @@ window.BRAZIL_LANG_DATA = {
       symbol: "lh / nh / ch / ç / qu",
       title: "2文字で1音を作る組み合わせ＆セジーリャ（ç）",
       summary:
-        "ポルトガル語では lh・nh・ch・qu・gu などの2文字セットが固有の音を持ちます。また、c の下にヒゲが付いた「ç（セジーリャ）」は a・o・u の前で必ず「サ行（[s]）」になります。ちなみに語頭の H（hotel, hora など）は常に発音しません（無音）。",
+        "ポルトガル語では lh・nh・ch・qu・gu などの2文字セットが固有の音を持つ。c の下にヒゲが付いた「ç（セジーリャ）」は a・o・u の前で必ず「サ行（[s]）」になる。語頭の H（hotel, hora など）は常に無音",
       tip:
-        "「lh」は日本語の「リャ行」、「nh」は「ニャ行」にとても近いので日本人には発音しやすい音です！例：caipirinha（カイピリーニャ）、trabalho（トラバーリョ）。",
+        "「lh」は日本語の「リャ行」、「nh」は「ニャ行」に近く、日本人には発音しやすい。例：caipirinha（カイピリーニャ）、trabalho（トラバーリョ）",
       examples: [
         { word: "trabalho", hl: "lh", ipa: "[tɾaˈba.ʎu]", kana: "トラバーリョ", meaning: "仕事", detail: "lh ＝ リャ・リュ・リョ" },
         { word: "caipirinha", hl: "nh", ipa: "[kaj.piˈɾi.ɲɐ]", kana: "カイピリーニャ", meaning: "カイピリーニャ", detail: "nh ＝ ニャ・ニュ・ニョ" },
@@ -145,11 +145,11 @@ window.BRAZIL_LANG_DATA = {
       id: "accents",
       label: "アクセント記号と強勢",
       symbol: "´  ^  ~  `  （記号が読み方を教えてくれる）",
-      title: "アクセント記号は「どこを強く・どう開くか」の親切な地図",
+      title: "アクセント記号は強勢と口の開きを示す目印",
       summary:
-        "ポルトガル語のアクセント記号は覚えるのが大変そうに見えますが、実は「発音のルール通りでない場所だけ教えてくれる親切な目印」です。記号がない単語は原則「後ろから2番目の音節（-a/-e/-o/-am/-em終わり）」か「最後の音節（それ以外）」を強く読みます。",
+        "アクセント記号は、発音のルール通りでない場所だけ教えてくれる目印。記号がない単語は原則「後ろから2番目の音節（-a/-e/-o/-am/-em終わり）」か「最後の音節（それ以外）」を強く読む",
       tip:
-        "鋭アクセント「´（アグード）」は口を大きく開く明るい音（é＝エ、ó＝オ）、山型「^（シルクンフレクソ）」は口を狭めたこもった音（ê＝エ、ô＝オ）になります。「avó（祖母＝アヴォー）」と「avô（祖父＝アヴォウ）」はこの記号だけで意味が変わります！",
+        "鋭アクセント「´（アグード）」は口を大きく開く明るい音（é＝エ、ó＝オ）、山型「^（シルクンフレクソ）」は口を狭めたこもった音（ê＝エ、ô＝オ）になる。「avó（祖母＝アヴォー）」と「avô（祖父＝アヴォウ）」はこの記号だけで意味が変わる",
       examples: [
         { word: "café", hl: "é", ipa: "[kaˈfɛ]", kana: "カフェ（口を開く）", meaning: "コーヒー", detail: "´（アグード）＝ 開いた強い母音" },
         { word: "você", hl: "ê", ipa: "[voˈse]", kana: "ヴォセ（口を狭める）", meaning: "あなた", detail: "^（シルクンフレクソ）＝ 閉じた強い母音" },
@@ -174,7 +174,7 @@ window.BRAZIL_LANG_DATA = {
   phrases: [
     // Greetings (8)
     { id: "p01", cat: "greetings", pt: "Olá! / Oi!", kana: "オラー！ / オイ！", ja: "こんにちは！／やあ！", note: "「Oi!」はブラジルで最も親しまれるカジュアルな挨拶。時間帯を問わず使える。" },
-    { id: "p02", cat: "greetings", pt: "Bom dia!", kana: "ボン・ジーア！", ja: "おはようございます！", note: "朝〜正午まで。店員やすれ違う人にも笑顔で言うのがブラジル流。" },
+    { id: "p02", cat: "greetings", pt: "Bom dia!", kana: "ボン・ジーア！", ja: "おはようございます！", note: "朝〜正午まで。店員やすれ違う人にも笑顔で言うのがブラジル流" },
     { id: "p03", cat: "greetings", pt: "Boa tarde!", kana: "ボア・タゥジ！", ja: "こんにちは！（午後）", note: "正午〜日没（18時頃）まで使用。tarde は女性名詞なので boa になる。" },
     { id: "p04", cat: "greetings", pt: "Boa noite!", kana: "ボア・ノイチ！", ja: "こんばんは！／おやすみ！", note: "日没後から。出会いの挨拶にも別れ際の挨拶にも使える。" },
     { id: "p05", cat: "greetings", pt: "Tudo bem? — Tudo bem, e você?", kana: "トゥードゥ・ベイン？ — トゥードゥ・ベイン、イ・ヴォセ？", ja: "元気ですか？ — 元気です、あなたは？", note: "挨拶とセットでほぼ必ず聞かれる定番やり取り。" },
@@ -184,53 +184,53 @@ window.BRAZIL_LANG_DATA = {
 
     // Food & Cafe (8)
     { id: "p09", cat: "food", pt: "Um cafezinho, por favor.", kana: "ウン・カフェジーニョ、ポゥ・ファヴォー", ja: "コーヒーを1杯お願いします。", note: "ブラジルの小さなカップで出される濃いコーヒー。砂糖たっぷり派も多い。" },
-    { id: "p10", cat: "food", pt: "Eu gostaria de um pão de queijo.", kana: "エウ・ゴスタリーア・ジ・ウン・パォン・ジ・ケイジュ", ja: "ポン・ジ・ケイジョを1ついただきたいのですが。", note: "「Eu gostaria de 〜」は丁寧で好印象な注文フレーズ。" },
+    { id: "p10", cat: "food", pt: "Eu gostaria de um pão de queijo.", kana: "エウ・ゴスタリーア・ジ・ウン・パォン・ジ・ケイジュ", ja: "ポン・ジ・ケイジョを1ついただきたいのですが。", note: "「Eu gostaria de 〜」は丁寧で好印象な注文フレーズ" },
     { id: "p11", cat: "food", pt: "O cardápio, por favor.", kana: "ウ・カゥダーピウ、ポゥ・ファヴォー", ja: "メニューをお願いします。", note: "レストランで席に着いたらまず使う一言。" },
-    { id: "p12", cat: "food", pt: "Água com gás ou sem gás?", kana: "アーグア・コン・ガイス・オウ・セイン・ガイス？", ja: "炭酸入りの水にしますか、炭酸なしにしますか？", note: "水を頼むと必ず聞かれます。炭酸なしなら「Sem gás, por favor」。" },
-    { id: "p13", cat: "food", pt: "Está uma delícia!", kana: "イスタ・ウマ・デリーシア！", ja: "すごく美味しいです！", note: "食事の感動を伝える最高の一言。店員さんやホストがとても喜びます。" },
-    { id: "p14", cat: "food", pt: "Ao ponto, por favor.", kana: "アオ・ポントゥ、ポゥ・ファヴォー", ja: "（お肉の焼き加減は）ミディアムでお願いします。", note: "シュハスコ店で必須！レア＝mal passado、ウェルダン＝bem passado。" },
+    { id: "p12", cat: "food", pt: "Água com gás ou sem gás?", kana: "アーグア・コン・ガイス・オウ・セイン・ガイス？", ja: "炭酸入りの水にしますか、炭酸なしにしますか？", note: "水を頼むと必ず聞かれる。炭酸なしなら「Sem gás, por favor」" },
+    { id: "p13", cat: "food", pt: "Está uma delícia!", kana: "イスタ・ウマ・デリーシア！", ja: "すごく美味しいです！", note: "食事の感動を伝える一言。店員やホストが喜ぶ" },
+    { id: "p14", cat: "food", pt: "Ao ponto, por favor.", kana: "アオ・ポントゥ、ポゥ・ファヴォー", ja: "（お肉の焼き加減は）ミディアムでお願いします。", note: "シュハスコ店で必須。レア＝mal passado、ウェルダン＝bem passado" },
     { id: "p15", cat: "food", pt: "A conta, por favor.", kana: "ア・コンタ、ポゥ・ファヴォー", ja: "お会計をお願いします。", note: "ブラジルではテーブル会計が基本。10%のサービス料が含まれていることが多い。" },
     { id: "p16", cat: "food", pt: "Saúde!", kana: "サウージ！", ja: "乾杯！（健康を祈って）", note: "カイピリーニャやキンキンに冷えたビール（cerveja gelada）で乾杯するときに。" },
 
     // Travel & Navigation (8)
-    { id: "p17", cat: "travel", pt: "Onde fica a estação de metrô?", kana: "オンジ・フィーカ・ア・イスタサォン・ジ・メトロ？", ja: "地下鉄の駅はどこにありますか？", note: "場所を尋ねるときは estar ではなく「ficar（〜に位置する）」を使うのが自然！" },
+    { id: "p17", cat: "travel", pt: "Onde fica a estação de metrô?", kana: "オンジ・フィーカ・ア・イスタサォン・ジ・メトロ？", ja: "地下鉄の駅はどこにありますか？", note: "場所を尋ねるときは estar ではなく「ficar（〜に位置する）」を使うのが自然" },
     { id: "p18", cat: "travel", pt: "Onde fica o banheiro?", kana: "オンジ・フィーカ・ウ・バニェイルゥ？", ja: "トイレはどこですか？", note: "旅先で真っ先に覚えておきたい実用フレーズ。" },
     { id: "p19", cat: "travel", pt: "Quero ir para a praia de Copacabana.", kana: "ケーロ・イー・パラ・ア・プライア・ジ・コパカバーナ", ja: "コパカバーナ海岸に行きたいです。", note: "タクシーや配車アプリの運転手に行き先を伝えるときに便利。" },
     { id: "p20", cat: "travel", pt: "Vire à direita / à esquerda.", kana: "ヴィーリ・ア・ジレイタ / ア・イスケゥダ", ja: "右に／左に曲がってください。", note: "まっすぐは「Siga em frente（シーガ・エイン・フレンチ）」。" },
     { id: "p21", cat: "travel", pt: "Tenho uma reserva no nome de Sato.", kana: "テーニョ・ウマ・ヘゼゥヴァ・ヌ・ノーミ・ジ・サトウ", ja: "サトウの名前で予約しています。", note: "ホテルのチェックインや人気レストランで使える定番文。" },
-    { id: "p22", cat: "travel", pt: "Pode tirar uma foto nossa?", kana: "ポージ・チラー・ウマ・フォートゥ・ノーサ？", ja: "私たちの写真を撮ってもらえますか？", note: "観光名所でお願いするときに。ただし治安のよい場所・相手を見極めて。" },
+    { id: "p22", cat: "travel", pt: "Pode tirar uma foto nossa?", kana: "ポージ・チラー・ウマ・フォートゥ・ノーサ？", ja: "私たちの写真を撮ってもらえますか？", note: "観光名所でお願いするときに。ただし治安のよい場所・相手を見極める" },
     { id: "p23", cat: "travel", pt: "Que horas sai o ônibus?", kana: "キ・オーラス・サイ・ウ・オーニブス？", ja: "バスは何時に出発しますか？", note: "長距離バス（rodoviária）や観光ツアーの出発時刻確認に。" },
     { id: "p24", cat: "travel", pt: "É longe daqui?", kana: "エ・ロンジ・ダキ？", ja: "ここから遠いですか？", note: "近いは「É perto daqui?（エ・ペゥトゥ・ダキ？）」。" },
 
     // Shopping & Numbers (8)
     { id: "p25", cat: "shopping", pt: "Quanto custa isso?", kana: "クワントゥ・クスタ・イーソゥ？", ja: "これはいくらですか？", note: "市場（feira）やお店で指差しながら使える万能フレーズ。" },
-    { id: "p26", cat: "shopping", pt: "Posso pagar com cartão?", kana: "ポーソゥ・パガー・コン・カゥタォン？", ja: "カードで支払えますか？", note: "ブラジルは露店でもクレジットカード決済（crédito / débito）が非常に普及している。" },
+    { id: "p26", cat: "shopping", pt: "Posso pagar com cartão?", kana: "ポーソゥ・パガー・コン・カゥタォン？", ja: "カードで支払えますか？", note: "ブラジルは露店でもクレジットカード決済（crédito / débito）が普及している" },
     { id: "p27", cat: "shopping", pt: "Só estou dando uma olhada.", kana: "ソー・イストウ・ダンドゥ・ウマ・オリャーダ", ja: "ちょっと見ているだけです。", note: "店員さんに声をかけられたときの柔らかい返し方。" },
-    { id: "p28", cat: "shopping", pt: "Tem um tamanho maior / menor?", kana: "テイン・ウン・タマーニョ・マイオー / メノー？", ja: "もう少し大きい／小さいサイズはありますか？", note: "「Tem 〜?（〜はありますか？）」はブラジル会話で超便利な表現。" },
-    { id: "p29", cat: "shopping", pt: "Faz um desconto?", kana: "ファイス・ウン・ジスコントゥ？", ja: "少し安くしてもらえますか？", note: "お土産市場や現金払い（à vista）のときに笑顔で聞いてみよう。" },
+    { id: "p28", cat: "shopping", pt: "Tem um tamanho maior / menor?", kana: "テイン・ウン・タマーニョ・マイオー / メノー？", ja: "もう少し大きい／小さいサイズはありますか？", note: "「Tem 〜?（〜はありますか？）」はブラジル会話で便利な表現" },
+    { id: "p29", cat: "shopping", pt: "Faz um desconto?", kana: "ファイス・ウン・ジスコントゥ？", ja: "少し安くしてもらえますか？", note: "お土産市場や現金払い（à vista）のときに笑顔で聞いてみる" },
     { id: "p30", cat: "shopping", pt: "Vou levar este aqui.", kana: "ヴォウ・レヴァー・エスチ・アキ", ja: "これにします（これを買います）。", note: "購入を決めるときの自然な一言。" },
     { id: "p31", cat: "shopping", pt: "Um, dois, três, quatro, cinco.", kana: "ウン、ドイス、トレイス、クワトルゥ、シンコゥ", ja: "1、2、3、4、5", note: "基本の数字。女性名詞の前では 1＝uma、2＝duas に変化する。" },
-    { id: "p32", cat: "shopping", pt: "Seis, sete, oito, nove, dez.", kana: "セイス、セーチ、オイトゥ、ノーヴィ、デイス", ja: "6、7、8、9、10", note: "電話番号で「6」を伝えるときは 3（três）と聞き間違えないよう「meia（メイア＝半分）」と言うのがブラジル流！" },
+    { id: "p32", cat: "shopping", pt: "Seis, sete, oito, nove, dez.", kana: "セイス、セーチ、オイトゥ、ノーヴィ、デイス", ja: "6、7、8、9、10", note: "電話番号で「6」を伝えるときは 3（três）と聞き間違えないよう「meia（メイア＝半分）」と言うのがブラジル流" },
 
     // Slang & Cheer (8)
-    { id: "p33", cat: "slang", pt: "Legal! / Que legal!", kana: "レガウ！ / キ・レガウ！", ja: "いいね！／最高！／クール！", note: "本来は「合法の」だが、ブラジルでは「すごくいいね！」の超定番リアクション。" },
-    { id: "p34", cat: "slang", pt: "Beleza!", kana: "ベレーザ！", ja: "了解！／バッチリ！／元気？", note: "「美しさ」が語源。挨拶にも相槌にもOKサイン代わりにも使える万能語。" },
-    { id: "p35", cat: "slang", pt: "Valeu!", kana: "ヴァレウ！", ja: "ありがとね！／サンキュー！", note: "友達同士や店員さんに軽くお礼を言うときの超ブラジルらしい表現。" },
-    { id: "p36", cat: "slang", pt: "Nossa! / Nossa Senhora!", kana: "ノーサ！", ja: "わあ！／うそでしょ！／すごい！", note: "驚き・感動のときに反射的に出る言葉。英語の Oh my gosh! に近い。" },
-    { id: "p37", cat: "slang", pt: "Bora! / Bora lá!", kana: "ボーラ！ / ボーラ・ラー！", ja: "さあ行こう！／やろうぜ！", note: "Vamos embora の短縮形。ブラジルの若者から大人まで日常的に使う。" },
-    { id: "p38", cat: "slang", pt: "Tudo joia!", kana: "トゥードゥ・ジョイア！", ja: "すべてバッチリ！（宝石みたいに最高！）", note: "joia＝宝石。親指を立てる「joinha（ジョイーニャ）」と相性抜群。" },
-    { id: "p39", cat: "slang", pt: "Vai Brasil! / Gol!", kana: "ヴァイ・ブラジウ！ / ゴウ！", ja: "行けブラジル！／ゴール！", note: "サッカー観戦の定番コール。ブラジル実況は「Goooooool!」と長く叫ぶ。" },
-    { id: "p40", cat: "slang", pt: "Saudade", kana: "サウダージ", ja: "郷愁・恋しさ・会いたい気持ち", note: "他言語に一語で訳せないと言われるポルトガル語の魂。「Estou com saudade（恋しい）」で使う。" },
+    { id: "p33", cat: "slang", pt: "Legal! / Que legal!", kana: "レガウ！ / キ・レガウ！", ja: "いいね！／最高！／クール！", note: "本来は「合法の」だが、ブラジルでは「すごくいいね！」の定番リアクション" },
+    { id: "p34", cat: "slang", pt: "Beleza!", kana: "ベレーザ！", ja: "了解！／バッチリ！／元気？", note: "「美しさ」が語源。挨拶にも相槌にもOKサイン代わりにも使える" },
+    { id: "p35", cat: "slang", pt: "Valeu!", kana: "ヴァレウ！", ja: "ありがとね！／サンキュー！", note: "友達同士や店員に軽くお礼を言うときの、ブラジルらしい表現" },
+    { id: "p36", cat: "slang", pt: "Nossa! / Nossa Senhora!", kana: "ノーサ！", ja: "わあ！／うそでしょ！／すごい！", note: "驚き・感動のときに反射的に出る言葉。英語の Oh my gosh! に近い" },
+    { id: "p37", cat: "slang", pt: "Bora! / Bora lá!", kana: "ボーラ！ / ボーラ・ラー！", ja: "さあ行こう！／やろうぜ！", note: "Vamos embora の短縮形。ブラジルでは若者から大人まで日常的に使う" },
+    { id: "p38", cat: "slang", pt: "Tudo joia!", kana: "トゥードゥ・ジョイア！", ja: "すべてバッチリ！（宝石みたいに最高！）", note: "joia＝宝石。親指を立てる「joinha（ジョイーニャ）」と相性が良い" },
+    { id: "p39", cat: "slang", pt: "Vai Brasil! / Gol!", kana: "ヴァイ・ブラジウ！ / ゴウ！", ja: "行けブラジル！／ゴール！", note: "サッカー観戦の定番コール。ブラジルの実況は「Goooooool!」と長く叫ぶ" },
+    { id: "p40", cat: "slang", pt: "Saudade", kana: "サウダージ", ja: "郷愁・恋しさ・会いたい気持ち", note: "他言語に一語で訳せないと言われるポルトガル語の代表語。「Estou com saudade（恋しい）」で使う" },
 
     // Polite & Emergency (8)
-    { id: "p41", cat: "emergency", pt: "Com licença.", kana: "コン・リセンサ", ja: "すみません（失礼します・通してください）", note: "人混みを通るときや、店員さんに話しかけるときの丁寧なクッション言葉。" },
+    { id: "p41", cat: "emergency", pt: "Com licença.", kana: "コン・リセンサ", ja: "すみません（失礼します・通してください）", note: "人混みを通るときや、店員に話しかけるときの丁寧なクッション言葉" },
     { id: "p42", cat: "emergency", pt: "Desculpa / Desculpe.", kana: "ジスクウパ / ジスクウピ", ja: "ごめんなさい／すみません。", note: "ぶつかったり謝るとき。より丁寧にするなら「Me desculpe」。" },
     { id: "p43", cat: "emergency", pt: "Não entendi. Pode falar mais devagar?", kana: "ナォン・エンテンジー。ポージ・ファラー・マイス・ジヴァガー？", ja: "聞き取れませんでした。もう少しゆっくり話してもらえますか？", note: "語学学習者・旅行者の最強の味方フレーズ！" },
-    { id: "p44", cat: "emergency", pt: "Você fala inglês ou japonês?", kana: "ヴォセ・ファーラ・イングレス・オウ・ジャポネイス？", ja: "英語か日本語は話せますか？", note: "サンパウロのリベルダーデ周辺では日本語が通じるお店も多い。" },
+    { id: "p44", cat: "emergency", pt: "Você fala inglês ou japonês?", kana: "ヴォセ・ファーラ・イングレス・オウ・ジャポネイス？", ja: "英語か日本語は話せますか？", note: "サンパウロのリベルダーデ周辺では日本語が通じる店も多い" },
     { id: "p45", cat: "emergency", pt: "Preciso de ajuda, por favor!", kana: "プレシーズゥ・ジ・アジューダ、ポゥ・ファヴォー！", ja: "助けが必要です、お願いします！", note: "困ったときに周囲へ助けを求める明確な表現。" },
-    { id: "p46", cat: "emergency", pt: "Não estou me sentindo bem.", kana: "ナォン・イストウ・ミ・センチンドゥ・ベイン", ja: "体調がよくありません。", note: "病院や薬局（farmácia）で症状を伝える最初のひと言。" },
+    { id: "p46", cat: "emergency", pt: "Não estou me sentindo bem.", kana: "ナォン・イストウ・ミ・センチンドゥ・ベイン", ja: "体調がよくありません。", note: "病院や薬局（farmácia）で症状を伝える最初のひと言" },
     { id: "p47", cat: "emergency", pt: "Perdi meu passaporte.", kana: "ペゥジー・メウ・パサポゥチ", ja: "パスポートをなくしました。", note: "緊急時に警察（polícia）や総領事館へ連絡するときに。" },
-    { id: "p48", cat: "emergency", pt: "De nada! / Imagina!", kana: "ジ・ナーダ！ / イマジーナ！", ja: "どういたしまして！／とんでもない！", note: "「Obrigado!」への返し。ブラジルでは「Imagina!（気にしないで！）」もとてもよく使われる。" }
+    { id: "p48", cat: "emergency", pt: "De nada! / Imagina!", kana: "ジ・ナーダ！ / イマジーナ！", ja: "どういたしまして！／とんでもない！", note: "「Obrigado!」への返し。ブラジルでは「Imagina!（気にしないで！）」もよく使われる" }
   ],
 
   dialogues: [
@@ -266,7 +266,7 @@ window.BRAZIL_LANG_DATA = {
       infinitive: "falar",
       meaning: "話す（-ar 規則動詞の代表）",
       group: "-ar 規則動詞",
-      note: "最も数が多い -ar 動詞の標準パターン。falar português（ポルトガル語を話す）など頻出。",
+      note: "最も数が多い -ar 動詞の標準パターン。falar português（ポルトガル語を話す）など頻出",
       tenses: {
         present: [
           { pron: "Eu", sub: "私", form: "falo", kana: "ファーロゥ", ex: "Eu falo um pouco de português.", exJa: "私はポルトガル語を少し話します。" },
@@ -303,7 +303,7 @@ window.BRAZIL_LANG_DATA = {
       infinitive: "comer",
       meaning: "食べる（-er 規則動詞の代表）",
       group: "-er 規則動詞",
-      note: "食事シーンで大活躍する -er 規則動詞。beber（飲む）・aprender（学ぶ）も同じ活用！",
+      note: "食事シーンで多用する -er 規則動詞。beber（飲む）・aprender（学ぶ）も同じ活用",
       tenses: {
         present: [
           { pron: "Eu", sub: "私", form: "como", kana: "コーモゥ", ex: "Eu como pão de queijo no café.", exJa: "朝食にポン・ジ・ケイジョを食べます。" },
@@ -377,7 +377,7 @@ window.BRAZIL_LANG_DATA = {
       infinitive: "ser",
       meaning: "〜である（本質・国籍・職業・性質）",
       group: "最重要・不規則動詞",
-      note: "英語の be 動詞のうち「変わりにくい本質・職業・出身・時刻」を担当。estar との使い分けが鍵！",
+      note: "英語の be 動詞のうち「変わりにくい本質・職業・出身・時刻」を担当。estar との使い分けが鍵",
       tenses: {
         present: [
           { pron: "Eu", sub: "私", form: "sou", kana: "ソウ", ex: "Eu sou japonês / japonesa.", exJa: "私は日本人です。" },
@@ -414,7 +414,7 @@ window.BRAZIL_LANG_DATA = {
       infinitive: "estar",
       meaning: "〜の状態にある・〜にいる（一時的状態・現在位置）",
       group: "最重要・不規則動詞",
-      note: "会話では語頭の「es-」を省いて tô / tá / tamos / tão と発音するのもブラジルらしさ！",
+      note: "会話では語頭の「es-」を省いて tô / tá / tamos / tão と発音するのがブラジルらしい",
       tenses: {
         present: [
           { pron: "Eu", sub: "私", form: "estou (tô)", kana: "イストウ（トウ）", ex: "Estou muito feliz hoje!", exJa: "今日はとても幸せです！" },
@@ -451,7 +451,7 @@ window.BRAZIL_LANG_DATA = {
       infinitive: "ir",
       meaning: "行く（＋動詞原形で「〜するつもり」）",
       group: "最重要・不規則動詞",
-      note: "移動だけでなく「vou + 動詞原形」でブラジル日常会話の未来表現を作る超重要動詞！",
+      note: "移動だけでなく「vou + 動詞原形」でブラジル日常会話の未来表現を作る重要動詞",
       tenses: {
         present: [
           { pron: "Eu", sub: "私", form: "vou", kana: "ヴォウ", ex: "Eu vou ao Brasil em julho.", exJa: "7月にブラジルへ行きます。" },
@@ -488,7 +488,7 @@ window.BRAZIL_LANG_DATA = {
       infinitive: "ter",
       meaning: "持つ・ある（ブラジルでは「〜がある」にも多用！）",
       group: "最重要・不規則動詞",
-      note: "「Tem café?（コーヒーある？）」「Tem muita gente（人が多い）」のように存在表現でも大活躍！",
+      note: "「Tem café?（コーヒーある？）」「Tem muita gente（人が多い）」のように存在表現でも使う",
       tenses: {
         present: [
           { pron: "Eu", sub: "私", form: "tenho", kana: "テーニョ", ex: "Eu tenho um amigo brasileiro.", exJa: "ブラジル人の友達がいます。" },
@@ -525,7 +525,7 @@ window.BRAZIL_LANG_DATA = {
       infinitive: "gostar de",
       meaning: "〜が好き（必ず前置詞 de とセット！）",
       group: "-ar 規則動詞 ＋ de",
-      note: "英語の like と違い、目的語の前に必ず「de」を置きます（de + o = do / de + a = da）。",
+      note: "英語の like と違い、目的語の前に必ず「de」を置く（de + o = do / de + a = da）",
       tenses: {
         present: [
           { pron: "Eu", sub: "私", form: "gosto de", kana: "ゴストゥ・ジ", ex: "Eu gosto muito de bossa nova!", exJa: "私はボサノバが大好きです！" },
@@ -599,7 +599,7 @@ window.BRAZIL_LANG_DATA = {
       infinitive: "fazer",
       meaning: "する・作る（天気・時間経過にも使う）",
       group: "不規則動詞",
-      note: "「Faz calor（暑い）」「Faz dois anos（2年になる）」など、多彩な表現を作る超頻出動詞。",
+      note: "「Faz calor（暑い）」「Faz dois anos（2年になる）」など、多彩な表現を作る頻出動詞",
       tenses: {
         present: [
           { pron: "Eu", sub: "私", form: "faço", kana: "ファーソゥ", ex: "Eu faço café toda manhã.", exJa: "毎朝コーヒーを淹れます。" },
@@ -679,49 +679,49 @@ window.BRAZIL_LANG_DATA = {
         audio: "Bom dia!",
         options: ["ボン・ジーア", "ボン・ディア", "ボム・ダイ", "ボン・ディー"],
         answer: 0,
-        explain: "ブラジルの多くの地域では d + i が口蓋化して「ジ」になります。また語末の -m は鼻母音になり「ボン・ジーア」と聞こえます。"
+        explain: "ブラジルの多くの地域では d + i が口蓋化して「ジ」になる。語末の -m は鼻母音になり、「ボン・ジーア」と聞こえる"
       },
       {
         prompt: "女性の話し手が「本当にありがとう！」と言うとき、正しい表現はどれ？",
         audio: "Muito obrigada!",
         options: ["Muito obrigado!", "Muito obrigada!", "Muita obrigado!", "Muito obrigados!"],
         answer: 1,
-        explain: "「ありがとう」は相手の性別ではなく「話し手自身の性別」で決まります。女性なら obrigada、男性なら obrigado。副詞の muito は変化しません。"
+        explain: "「ありがとう」は相手の性別ではなく「話し手自身の性別」で決まる。女性なら obrigada、男性なら obrigado。副詞の muito は変化しない"
       },
       {
         prompt: "ブラジル日常会話で「私たち」を表す超定番表現「A gente」を使うとき、動詞 falar（話す）の現在形はどれ？",
         audio: "A gente fala português.",
         options: ["A gente falamos", "A gente falo", "A gente fala", "A gente falam"],
         answer: 2,
-        explain: "「A gente（人々＝私たち）」は意味は複数でも、文法的には3人称単数扱い！そのため「A gente fala」と活用します。"
+        explain: "「A gente（人々＝私たち）」は意味は複数でも、文法的には3人称単数扱い。そのため「A gente fala」と活用する"
       },
       {
         prompt: "ポルトガル語由来の日本語で「pão（パォン）」が語源となった言葉はどれ？",
         audio: "pão",
         options: ["パンツ", "パン", "パウンド", "パニック"],
         answer: 1,
-        explain: "16世紀の南蛮貿易でポルトガル人から「pão」が伝わり、日本語の「パン」になりました。他にも botão（ボタン）、copo（コップ）など多数あります。"
+        explain: "16世紀の南蛮貿易でポルトガル人から「pão」が伝わり、日本語の「パン」になった。他にも botão（ボタン）、copo（コップ）など多数ある"
       },
       {
         prompt: "リオデジャネイロの「Rio」や、車の「carro」の R / RR はブラジルでどの音に近く発音される？",
         audio: "Rio de Janeiro, carro",
         options: ["日本語の「ハ行」に近い息の音", "日本語の「サ行」", "英語の「L」の音", "発音せず無音になる"],
         answer: 0,
-        explain: "語頭の R や語中の RR は日本語の「ハ・ヒ・フ・ヘ・ホ」に近い喉の摩擦音になります（ヒオ、カッホ）。母音間の単独 r だけはラ行です。"
+        explain: "語頭の R や語中の RR は日本語の「ハ・ヒ・フ・ヘ・ホ」に近い喉の摩擦音になる（ヒオ、カッホ）。母音間の単独 r だけはラ行"
       },
       {
         prompt: "「私はコーヒーが大好きです」を正しく表す文はどれ？（gostar の使い方に注目！）",
         audio: "Eu gosto muito de café.",
         options: ["Eu gosto muito café.", "Eu gosto muito em café.", "Eu gosto muito de café.", "Eu gosto muito para café."],
         answer: 2,
-        explain: "動詞 gostar（好き）は必ず前置詞「de」とセットで「gostar de 〜」と使います！"
+        explain: "動詞 gostar（好き）は必ず前置詞「de」とセットで「gostar de 〜」と使う"
       },
       {
         prompt: "ブラジルで友達に「いいね！最高！」とリアクションするときの定番スラングはどれ？",
         audio: "Que legal!",
         options: ["Desculpa!", "Legal!", "Longe!", "Sem gás!"],
         answer: 1,
-        explain: "「Legal!（レガウ）」はブラジルで毎日何十回も耳にする「いいね！・クール！」の定番語です。"
+        explain: "「Legal!（レガウ）」はブラジルで毎日何十回も耳にする「いいね！・クール！」の定番語"
       }
     ],
     listening: [
@@ -744,35 +744,35 @@ window.BRAZIL_LANG_DATA = {
         audio: "Pode falar mais devagar, por favor?",
         options: ["お会計をお願いしている", "もう少しゆっくり話してほしいと頼んでいる", "値段を交渉している", "写真を撮ってほしいと頼んでいる"],
         answer: 1,
-        explain: "「devagar（ジヴァガー）」は「ゆっくり」。語学学習中や旅行中にとても役立つ表現です。"
+        explain: "「devagar（ジヴァガー）」は「ゆっくり」。語学学習中や旅行中に役立つ"
       },
       {
         prompt: "音声を聞いて、時間帯として正しいものを選んでください。",
         audio: "Boa noite! Tudo bem?",
         options: ["早朝（おはよう）", "正午〜夕方（こんにちは）", "夜（こんばんは）", "食事中（いただきます）"],
         answer: 2,
-        explain: "「Boa noite（ボア・ノイチ）」は日没後の挨拶「こんばんは／おやすみ」です。"
+        explain: "「Boa noite（ボア・ノイチ）」は日没後の挨拶「こんばんは／おやすみ」"
       },
       {
         prompt: "音声を聞いて、正しい意味を選んでください。",
         audio: "Quanto custa isso?",
         options: ["これは何ですか？", "これはいくらですか？", "これは美味しいですか？", "カードは使えますか？"],
         answer: 1,
-        explain: "「Quanto custa isso?（クワントゥ・クスタ・イーソゥ？）」は買い物で必須の「これはいくらですか？」です。"
+        explain: "「Quanto custa isso?（クワントゥ・クスタ・イーソゥ？）」は買い物で必須の「これはいくらですか？」"
       },
       {
         prompt: "音声を聞いて、言われている料理・飲み物を選んでください。",
         audio: "Água sem gás, por favor.",
         options: ["炭酸入りの水", "炭酸なしの水", "砂糖なしのコーヒー", "ライム入りのカイピリーニャ"],
         answer: 1,
-        explain: "「sem」は「〜なし」、「com」は「〜入り」。「sem gás」で炭酸なしの水になります。"
+        explain: "「sem」は「〜なし」、「com」は「〜入り」。「sem gás」で炭酸なしの水になる"
       },
       {
         prompt: "音声を聞いて、感情・ニュアンスに最も近いものを選んでください。",
         audio: "Está uma delícia!",
         options: ["とても暑いです！", "とても美味しいです！", "とても遠いです！", "とても遅いです！"],
         answer: 1,
-        explain: "「Está uma delícia!（イスタ・ウマ・デリーシア！）」は料理を絶賛するときの定番表現です。"
+        explain: "「Está uma delícia!（イスタ・ウマ・デリーシア！）」は料理を絶賛するときの定番表現"
       }
     ],
     culture: [
@@ -781,49 +781,49 @@ window.BRAZIL_LANG_DATA = {
         audio: "Brasília",
         options: ["サンパウロ", "リオデジャネイロ", "ブラジリア", "サルヴァドール"],
         answer: 2,
-        explain: "都市計画家ルシオ・コスタと建築家オスカー・ニーマイヤーによって内陸部に建設された計画都市「ブラジリア」です。"
+        explain: "都市計画家ルシオ・コスタと建築家オスカー・ニーマイヤーによって内陸部に建設された計画都市「ブラジリア」"
       },
       {
         prompt: "サンパウロにあり、赤い鳥居や日本食店が並ぶ世界最大級の日系人街の名前は？",
         audio: "Liberdade",
         options: ["コパカバーナ", "リベルダーデ（Liberdade）", "ペロウリーニョ", "イパネマ"],
         answer: 1,
-        explain: "「リベルダーデ（自由の意）」は1908年の笠戸丸以降に移民した日系人が築いた街で、毎週日曜の東洋市（Feira da Liberdade）も大人気です。"
+        explain: "「リベルダーデ（自由の意）」は1908年の笠戸丸以降に移民した日系人が築いた街。毎週日曜の東洋市（Feira da Liberdade）も人気"
       },
       {
         prompt: "ブラジルで絶対にしてはいけない「NGジェスチャー」として有名なのはどれ？",
         audio: "Joinha",
         options: ["親指を立てる（グッド／ジョイーニャ）", "親指と人差し指で輪を作る（OKサイン）", "手を振る", "笑顔でうなずく"],
         answer: 1,
-        explain: "親指と人差し指で作る「OKサイン」は、ブラジルでは下品な侮辱ジェスチャーと受け取られることがあります！代わりに親指を立てる「ジョイーニャ」を使いましょう。"
+        explain: "親指と人差し指で作る「OKサイン」は、ブラジルでは下品な侮辱ジェスチャーと受け取られることがある。代わりに親指を立てる「ジョイーニャ」を使う"
       },
       {
         prompt: "ブラジルの伝統料理「フェイジョアーダ（Feijoada）」の主な材料は？",
         audio: "Feijoada",
         options: ["黒豆と豚肉・ソーセージの煮込み", "白身魚とココナッツミルクのシチュー", "チーズとタピオカ粉の焼きパン", "牛肉の串焼きステーキ"],
         answer: 0,
-        explain: "フェイジョアーダは黒インゲン豆（feijão preto）と豚肉をじっくり煮込んだ国民食。ご飯、ファロッファ、ケール炒め、オレンジと一緒に味わいます。"
+        explain: "フェイジョアーダは黒インゲン豆（feijão preto）と豚肉を煮込んだ国民食。ご飯、ファロッファ、ケール炒め、オレンジと一緒に食べる"
       },
       {
         prompt: "南米で唯一ブラジルだけが公用語としてポルトガル語を話す歴史的きっかけとなった1494年の条約は？",
         audio: "Tratado de Tordesilhas",
         options: ["ウェストファリア条約", "トルデシリャス条約", "サンフランシスコ条約", "ウィーン議定書"],
         answer: 1,
-        explain: "1494年のトルデシリャス条約でスペインとポルトガルが新世界の勢力圏を分けた結果、東側のブラジルがポルトガル領となりました。"
+        explain: "1494年のトルデシリャス条約でスペインとポルトガルが新世界の勢力圏を分けた結果、東側のブラジルがポルトガル領となった"
       },
       {
         prompt: "ブラジルの大晦日（レヴェイヨン / Réveillon）に、平和と幸運を願って多くの人が身につける服の色は？",
         audio: "Réveillon",
         options: ["真っ赤な服", "真っ白な服", "黒いスーツ", "緑と黄色のユニフォーム"],
         answer: 1,
-        explain: "大晦日の夜、ブラジル人は平和を象徴する「白い服」を着て海辺に集まり、年越し花火とともに7回波を飛び越えて願い事をする習慣があります。"
+        explain: "大晦日の夜、ブラジル人は平和を象徴する「白い服」を着て海辺に集まり、年越し花火とともに7回波を飛び越えて願い事をする習慣がある"
       },
       {
         prompt: "アマゾン川最大の玄関口都市マナウス（Manaus）で見られる有名な自然現象は？",
         audio: "Encontro das Águas",
         options: ["白い砂丘にエメラルドの湖が出現する", "黒と茶色の2つの大河が混ざらず並行して流れる", "高さ80m超の275本の滝が連なる", "冬に氷河が海に崩落する"],
         answer: 1,
-        explain: "黒いネグロ川と茶色いソリモンエス川が水温・流速・密度の違いから数kmにわたって混ざらず並ぶ「二河川合流（Encontro das Águas）」が有名です。"
+        explain: "黒いネグロ川と茶色いソリモンエス川が水温・流速・密度の違いから数kmにわたって混ざらず並ぶ「二河川合流（Encontro das Águas）」が有名"
       }
     ]
   }

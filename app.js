@@ -309,7 +309,7 @@
 
     if (!filtered.length) {
       gridEl.innerHTML = `<div class="editorial-card" style="grid-column: 1 / -1; text-align: center;">
-        <p style="margin:0;">条件に一致するフレーズが見つかりませんでした。検索キーワードや絞り込みを解除してみてください。</p>
+        <p style="margin:0;">該当するフレーズがない。検索キーワードや絞り込みを解除する</p>
       </div>`;
       return;
     }
@@ -511,13 +511,13 @@
     if (state.quizIndex >= total) {
       const ratio = state.quizScore / total;
       let rank = "Turista（ブラジル旅の始まり！）";
-      let msg = "まずは発音ラボやフレーズ帳を聴きながら復習してみましょう！";
+      let msg = "発音ラボとフレーズ帳で復習";
       if (ratio >= 0.85) {
         rank = "Mestre do Brasil（ブラジル達人！）";
-        msg = "素晴らしい成績です！現地でも自信を持ってコミュニケーションできます！";
+        msg = "高得点。現地でも通じるレベル";
       } else if (ratio >= 0.6) {
         rank = "Carioca Honorário（名誉ブラジル人！）";
-        msg = "とても良い調子です！あと少しでパーフェクト！";
+        msg = "好調。あと少しで満点";
       }
 
       box.innerHTML = `

@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://brazil-atlas.hisator-notebook.com/sitemap.xml
